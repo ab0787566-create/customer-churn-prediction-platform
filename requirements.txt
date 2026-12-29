@@ -1,0 +1,17 @@
+
+pandas
+numpy
+scikit-learn==1.6.1
+matplotlib
+seaborn
+xgboost
+shap
+mlflow
+fastapi
+uvicorn
+streamlit
+requests
+psycopg2-binary
+python-dotenv
+joblib
+pytest
