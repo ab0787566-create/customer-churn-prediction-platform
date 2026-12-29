@@ -14,7 +14,10 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 load_dotenv(PROJECT_ROOT / ".env")
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/predict")
+API_URL = os.getenv(
+    "API_URL",
+    "https://customer-churn-prediction-platform-jawt.onrender.com/predict"
+)
 
 
 # Database connection
